@@ -1,0 +1,41 @@
+{
+  "name": "Mind-Mind Apps",
+  "identifier": "com.mind-mind-ai.source",
+  "subtitle": "CALI ja muut omat iOS-sovellukset",
+  "description": "Henkilökohtainen SideStore- ja BariStore-lähde CALI-sovellukselle ja tuleville omille iOS-apeille.",
+  "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
+  "website": "https://github.com/mind-mind-ai/sidestore-source",
+  "tintColor": "#1C1C1E",
+  "featuredApps": [
+    "com.example.cali"
+  ],
+  "apps": [
+    {
+      "name": "CALI",
+      "bundleIdentifier": "com.example.cali",
+      "developerName": "mind-mind-ai",
+      "subtitle": "Treeni- ja kalistenikkaseuranta",
+      "localizedDescription": "CALI-treenisovellus iPhonelle ja iPadille. Sisältää harjoitusseurannan, anatomisen lihaskartan, gallerian ja kotinäytön widgetin.",
+      "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
+      "tintColor": "#1C1C1E",
+      "category": "health",
+      "version": "1.4.0",
+      "versionDate": "2026-12-27T00:00:00Z",
+      "versionDescription": "Anatominen lihaskartta, treenin lihasesikatselu, täysi lokalisointi ja uudet CALI-kuvitukset.",
+      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.4.0-b11/CALI.ipa",
+      "size": 0,
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "11",
+          "date": "2026-12-27T00:00:00Z",
+          "localizedDescription": "Anatominen lihaskartta, treenin lihasesikatselu, täysi lokalisointi ja uudet CALI-kuvitukset.",
+          "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.4.0-b11/CALI.ipa",
+          "size": 0,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
