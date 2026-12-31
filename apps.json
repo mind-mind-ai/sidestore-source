@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.11",
-      "versionDate": "2026-12-31T22:52:04Z",
-      "versionDescription": "CALI v1.6.11 (build 26): Täysi kielenvaihto (ajastin, tilastot, asetukset, ohjelmat, kuvat), tarkat liikeikonit kaikille 95+ liikkeelle, siistimpi liikkuva vektorihahmo, Ohjelmat-välilehti avautuu suoraan Ohjelmat-osioon, ja siistitty kalenterin ylärivi.",
-      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.11-b26/CALI.ipa",
-      "size": 7444041,
+      "version": "1.6.12",
+      "versionDate": "2026-12-31T23:30:43Z",
+      "versionDescription": "CALI v1.6.12 (build 27): Käsipainonosto (Hammer Curl) korvattu kuminauha-venytyksellä ja käsipainoikonit poistettu.",
+      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.12-b27/CALI.ipa",
+      "size": 7444044,
       "versions": [
+        {
+          "version": "1.6.12",
+          "buildVersion": "27",
+          "date": "2026-12-31T23:30:43Z",
+          "localizedDescription": "CALI v1.6.12 (build 27): Käsipainonosto (Hammer Curl) korvattu kuminauha-venytyksellä ja käsipainoikonit poistettu.",
+          "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.12-b27/CALI.ipa",
+          "size": 7444044,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.11",
           "buildVersion": "26",
