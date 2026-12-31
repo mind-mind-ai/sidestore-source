@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.7",
-      "versionDate": "2026-12-31T18:47:35Z",
+      "version": "1.6.8",
+      "versionDate": "2026-12-31T19:38:26Z",
       "versionDescription": "Täysi 11 kielen lokalisointi, harmaa Kipeä-tila, Ohjelmat-välilehdet, puhdas ja joustava Ohje-rakentaja, sekä korjattu liikkuva vektorihahmo.",
-      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.7-b22/CALI.ipa",
-      "size": 7446557,
+      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.8-b23/CALI.ipa",
+      "size": 7446556,
       "versions": [
+        {
+          "version": "1.6.8",
+          "buildVersion": "23",
+          "date": "2026-12-31T19:38:26Z",
+          "localizedDescription": "Täysi 11 kielen lokalisointi, harmaa Kipeä-tila, Ohjelmat-välilehdet, puhdas ja joustava Ohje-rakentaja, sekä korjattu liikkuva vektorihahmo.",
+          "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.8-b23/CALI.ipa",
+          "size": 7446556,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.7",
           "buildVersion": "22",
