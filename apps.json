@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.8",
-      "versionDate": "2026-12-31T19:38:26Z",
-      "versionDescription": "Täysi 11 kielen lokalisointi, harmaa Kipeä-tila, Ohjelmat-välilehdet, puhdas ja joustava Ohje-rakentaja, sekä korjattu liikkuva vektorihahmo.",
-      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.8-b23/CALI.ipa",
-      "size": 7446556,
+      "version": "1.6.11",
+      "versionDate": "2026-12-31T22:52:04Z",
+      "versionDescription": "CALI v1.6.11 (build 26): Täysi kielenvaihto (ajastin, tilastot, asetukset, ohjelmat, kuvat), tarkat liikeikonit kaikille 95+ liikkeelle, siistimpi liikkuva vektorihahmo, Ohjelmat-välilehti avautuu suoraan Ohjelmat-osioon, ja siistitty kalenterin ylärivi.",
+      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.11-b26/CALI.ipa",
+      "size": 7444041,
       "versions": [
+        {
+          "version": "1.6.11",
+          "buildVersion": "26",
+          "date": "2026-12-31T22:52:04Z",
+          "localizedDescription": "CALI v1.6.11 (build 26): Täysi kielenvaihto (ajastin, tilastot, asetukset, ohjelmat, kuvat), tarkat liikeikonit kaikille 95+ liikkeelle, siistimpi liikkuva vektorihahmo, Ohjelmat-välilehti avautuu suoraan Ohjelmat-osioon, ja siistitty kalenterin ylärivi.",
+          "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.11-b26/CALI.ipa",
+          "size": 7444041,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.8",
           "buildVersion": "23",
