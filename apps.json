@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.12",
-      "versionDate": "2026-12-31T23:30:43Z",
-      "versionDescription": "CALI v1.6.12 (build 27): Käsipainonosto (Hammer Curl) korvattu kuminauha-venytyksellä ja käsipainoikonit poistettu.",
-      "downloadURL": "https://github.com/mind-mind-ai/sidestore-source/releases/download/cali-v1.6.12-b27/CALI.ipa",
-      "size": 7444044,
+      "version": "1.6.13",
+      "versionDate": "2027-01-01T01:40:37Z",
+      "versionDescription": "CALI v1.6.13 (build 28): 363 calisthenics-liikettä ja 11 kieltä (ml. suomi ja venäjä).",
+      "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+      "size": 8856504,
       "versions": [
+        {
+          "version": "1.6.13",
+          "buildVersion": "28",
+          "date": "2027-01-01T01:40:37Z",
+          "localizedDescription": "CALI v1.6.13 (build 28): 363 calisthenics-liikettä ja 11 kieltä (ml. suomi ja venäjä).",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 8856504,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.12",
           "buildVersion": "27",
