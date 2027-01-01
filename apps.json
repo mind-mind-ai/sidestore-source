@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.13",
-      "versionDate": "2027-01-01T01:40:37Z",
-      "versionDescription": "CALI v1.6.13 (build 28): 363 calisthenics-liikettä ja 11 kieltä (ml. suomi ja venäjä).",
+      "version": "1.6.14",
+      "versionDate": "2027-01-01T12:03:46Z",
+      "versionDescription": "CALI v1.6.14 (build 29): Vanhat 21 kovakoodattua liikettä poistettu — vain uudet 363 calisthenics-liikettä ja 11 kieltä.",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 8856504,
+      "size": 8848735,
       "versions": [
+        {
+          "version": "1.6.14",
+          "buildVersion": "29",
+          "date": "2027-01-01T12:03:46Z",
+          "localizedDescription": "CALI v1.6.14 (build 29): Vanhat 21 kovakoodattua liikettä poistettu — vain uudet 363 calisthenics-liikettä ja 11 kieltä.",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 8848735,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.13",
           "buildVersion": "28",
