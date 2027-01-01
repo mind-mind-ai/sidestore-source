@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.17",
-      "versionDate": "2027-01-01T14:33:08Z",
-      "versionDescription": "CALI v1.6.17 (build 32): Aloita-nappi lihasnäkymässä + ohjatussa treenissä 3D-video, Edellinen/Seuraava, Ohjeet sekä Helpompi/Vaikeampi -vaihto.",
+      "version": "1.6.18",
+      "versionDate": "2027-01-01T15:19:04Z",
+      "versionDescription": "CALI v1.6.18 (build 33): Aloita-nappi lihasnäkymässä + ohjatussa treenissä 3D-video, Edellinen/Seuraava, Ohjeet sekä Helpompi/Vaikeampi -vaihto.",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 8994929,
+      "size": 9026311,
       "versions": [
+        {
+          "version": "1.6.18",
+          "buildVersion": "33",
+          "date": "2027-01-01T15:19:04Z",
+          "localizedDescription": "CALI v1.6.18 (build 33): Aloita-nappi lihasnäkymässä + ohjatussa treenissä 3D-video, Edellinen/Seuraava, Ohjeet sekä Helpompi/Vaikeampi -vaihto.",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 9026311,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.17",
           "buildVersion": "32",
