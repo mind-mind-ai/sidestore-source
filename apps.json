@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.20",
-      "versionDate": "2027-01-01T19:32:44Z",
-      "versionDescription": "CALI v1.6.20 (build 35): Kaikki liikkeet valittavissa ja esikatseltavissa (3D-video + ohjeet) sekä treenipohjissa että aktiivisessa liikelistassa.",
+      "version": "1.6.21",
+      "versionDate": "2027-01-01T23:02:33Z",
+      "versionDescription": "CALI v1.6.21 (build 36): Aloita-nappi Lihas- ja Ryhmät-välilehdille, harmaa Kipeä-väri yhtenäistetty, 3D-videot, oikeat liikekuvat & klikattavat liikelistat.",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 9038560,
+      "size": 9037802,
       "versions": [
+        {
+          "version": "1.6.21",
+          "buildVersion": "36",
+          "date": "2027-01-01T23:02:33Z",
+          "localizedDescription": "CALI v1.6.21 (build 36): Aloita-nappi Lihas- ja Ryhmät-välilehdille, harmaa Kipeä-väri yhtenäistetty, 3D-videot, oikeat liikekuvat & klikattavat liikelistat.",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 9037802,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.20",
           "buildVersion": "35",
