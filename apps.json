@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.15",
-      "versionDate": "2027-01-01T13:21:11Z",
-      "versionDescription": "CALI v1.6.15 (build 30): 3D MP4 -liikevideot tikku-ukon tilalla + 363 calisthenics-liikettä ja 11 kieltä.",
+      "version": "1.6.16",
+      "versionDate": "2027-01-01T14:08:12Z",
+      "versionDescription": "CALI v1.6.16 (build 31): Oikeat liikekuvat listassa + 3D MP4 -videot + 363 calisthenics-liikettä ja 11 kieltä.",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 8988060,
+      "size": 8994929,
       "versions": [
+        {
+          "version": "1.6.16",
+          "buildVersion": "31",
+          "date": "2027-01-01T14:08:12Z",
+          "localizedDescription": "CALI v1.6.16 (build 31): Oikeat liikekuvat listassa + 3D MP4 -videot + 363 calisthenics-liikettä ja 11 kieltä.",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 8994929,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.15",
           "buildVersion": "30",
