@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.22",
-      "versionDate": "2027-01-02T11:11:51Z",
-      "versionDescription": "CALI v1.6.22 (build 37): Korjattu uloskirjautumisen Face ID -uudelleenkirjautumisbugi ja lisätty varmuuskopion palautus (.json) kirjautumisruudulle.",
+      "version": "1.6.23",
+      "versionDate": "2027-01-02T12:01:26Z",
+      "versionDescription": "CALI v1.6.23 (build 38): Korjattu uloskirjautuminen (avaa nyt kirjautumisruudun) + varmuuskopion palautus (.json).",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 9038040,
+      "size": 9179173,
       "versions": [
+        {
+          "version": "1.6.23",
+          "buildVersion": "38",
+          "date": "2027-01-02T12:01:26Z",
+          "localizedDescription": "CALI v1.6.23 (build 38): Korjattu uloskirjautuminen (avaa nyt kirjautumisruudun) + varmuuskopion palautus (.json).",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 9179173,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.22",
           "buildVersion": "37",
