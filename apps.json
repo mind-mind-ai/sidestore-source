@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.23",
-      "versionDate": "2027-01-02T12:01:26Z",
-      "versionDescription": "CALI v1.6.23 (build 38): Korjattu uloskirjautuminen (avaa nyt kirjautumisruudun) + varmuuskopion palautus (.json).",
+      "version": "1.6.24",
+      "versionDate": "2027-01-02T14:32:08Z",
+      "versionDescription": "CALI v1.6.24 (build 39): Pilvikirjautuminen ja automaattinen synkkaus (cali-fit.pages.dev) suoraan iOS-apissa — kirjaudu muhku-tililläsi ja näet kaikki 439 treenipäivää!",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 9179173,
+      "size": 9184519,
       "versions": [
+        {
+          "version": "1.6.24",
+          "buildVersion": "39",
+          "date": "2027-01-02T14:32:08Z",
+          "localizedDescription": "CALI v1.6.24 (build 39): Pilvikirjautuminen ja automaattinen synkkaus (cali-fit.pages.dev) suoraan iOS-apissa — kirjaudu muhku-tililläsi ja näet kaikki 439 treenipäivää!",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 9184519,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.23",
           "buildVersion": "38",
