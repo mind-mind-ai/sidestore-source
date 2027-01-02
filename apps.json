@@ -19,12 +19,21 @@
       "iconURL": "https://raw.githubusercontent.com/mind-mind-ai/sidestore-source/main/icons/cali.png",
       "tintColor": "#1C1C1E",
       "category": "health",
-      "version": "1.6.21",
-      "versionDate": "2027-01-01T23:02:33Z",
-      "versionDescription": "CALI v1.6.21 (build 36): Aloita-nappi Lihas- ja Ryhmät-välilehdille, harmaa Kipeä-väri yhtenäistetty, 3D-videot, oikeat liikekuvat & klikattavat liikelistat.",
+      "version": "1.6.22",
+      "versionDate": "2027-01-02T11:11:51Z",
+      "versionDescription": "CALI v1.6.22 (build 37): Korjattu uloskirjautumisen Face ID -uudelleenkirjautumisbugi ja lisätty varmuuskopion palautus (.json) kirjautumisruudulle.",
       "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
-      "size": 9037802,
+      "size": 9038040,
       "versions": [
+        {
+          "version": "1.6.22",
+          "buildVersion": "37",
+          "date": "2027-01-02T11:11:51Z",
+          "localizedDescription": "CALI v1.6.22 (build 37): Korjattu uloskirjautumisen Face ID -uudelleenkirjautumisbugi ja lisätty varmuuskopion palautus (.json) kirjautumisruudulle.",
+          "downloadURL": "https://cali-fit.pages.dev/CALI-clean.ipa",
+          "size": 9038040,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.21",
           "buildVersion": "36",
